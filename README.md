@@ -4,7 +4,7 @@
 
 I’m Phil. I bring stories from my tabletop campaigns into games about faith, sacrifice and redemption. **The Eternal ♱** is the world those stories share.
 
-**[Official Links](https://sites.google.com/view/christianrpggamers/links)** · [Official site](https://sites.google.com/view/christianrpggamers) · [YouTube](https://www.youtube.com/@TheEternalRPG) · [itch.io](https://christian-rpg-gamers.itch.io/) · [Community](https://www.reddit.com/r/TheEternalBalanceRPG/) · [Ko-fi](https://ko-fi.com/phil777)
+**[Official Links](https://sites.google.com/view/christianrpggamers/links)** · [Official site](https://sites.google.com/view/christianrpggamers) · [YouTube](https://www.youtube.com/@TheEternalRPG) · [itch.io](https://christian-rpg-gamers.itch.io/) · [Community](https://www.reddit.com/r/ChristianRPGEternal/) · [Ko-fi](https://ko-fi.com/phil777)
 
 **[Play all 10 browser games](https://christianrpggamers.github.io/arcade/)** · [Apps and tools](#tabletop-and-learning) · [Updates](#updates-only)
 
