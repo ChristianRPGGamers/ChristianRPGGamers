@@ -130,4 +130,11 @@ Tell me the build, device, what you tried and what happened. Please keep private
 
 [Visit The Eternal ♱](https://sites.google.com/view/christianrpggamers/the-eternal) · [Watch Christian RPG Gamers](https://www.youtube.com/@ChristianRPGGamers) · [Submit a report](https://github.com/ChristianRPGGamers/ChristianRPGGamers/issues/new)
 
+---
+
+**© 2026 Phil · Christian RPG Gamers · The Eternal ♱**  
 *Human-Directed · AI-Assisted Artwork and Development*
+
+Inspiration is encouraged. Original creative contributions are protected where applicable. Community use is welcomed under our [Copyright & Community Use Policy](https://github.com/ChristianRPGGamers/ChristianRPGGamers/blob/main/COPYRIGHT.md).
+
+**Create freely. Give credit honestly. Support generously. Glorify God.**
