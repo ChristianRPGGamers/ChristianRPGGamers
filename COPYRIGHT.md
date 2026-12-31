@@ -1,11 +1,38 @@
 # Copyright & Community Use Policy
 
 **Christian RPG Gamers · The Eternal ♱**  
-© 2026 Phil, creator of Christian RPG Gamers · Version 1.0
+© 2026 Phil, creator of Christian RPG Gamers · Version 1.2
 
 > **Create freely. Give credit honestly. Support generously. Glorify God.**
 
 I believe creativity is a gift from God. I hope my stories and games give you the confidence to create something of your own. If a journey through Ma-ere-ah inspires you to build a new world, I’d love to see where you take it.
+
+## Record, stream and share
+
+**You’re welcome to record, livestream, discuss, review and share my public games and apps on YouTube, social media and other platforms.** You can monetize your own coverage. You don’t need to ask me first if you follow the terms below.
+
+I make videos too. I want you to feel free to say what worked, what fell short and what you would change. Honest criticism is welcome, even when we disagree. I ask you to speak in good faith, keep clips in context and treat people with dignity. My hope is that the way we create and speak about one another brings glory to God. You don’t have to share my faith or give a positive review.
+
+### What this permission covers
+
+- **Your own coverage.** Publish full playthroughs, clips, Shorts, livestreams, screenshots, reactions, reviews, podcasts, tutorials and guides. You may use your own captures in posts and thumbnails. Ads, subscriptions, sponsorships and viewer tips are welcome.
+- **Credit.** When using my material under this permission, name the project and Phil of Christian RPG Gamers. Put the credit in the post, description, stream notes or video. Link to the official project when possible. You can always share public links or discuss your own opinions without a formal credit.
+- **Sharing.** Share official links to my videos, games and downloads. This permission covers your own recordings and commentary. Please ask before reuploading my videos or distributing my files.
+
+> Example credit for a video  
+> *Arrowfall* by Phil of [Christian RPG Gamers](https://sites.google.com/view/christianrpggamers) · [Play the game](https://christianrpggamers.github.io/arcade/arrowfall.html)
+
+### Protect everyone’s privacy
+
+**Before you share, check what you might reveal about yourself or anyone else.** This applies to everyone, including players, creators, viewers, collaborators, family members and people who happen to be in the background.
+
+- **Keep personal details private.** Use screen names. Don’t reveal someone’s real name, face, voice or the identity behind a username without their permission. Ask what they’re comfortable sharing and where. If you’re unsure, leave it out.
+- **Never publish sensitive information.** Keep home addresses, personal phone numbers, private email addresses, live locations, bank and card details, ID numbers, passwords and login codes out of public content, including your own. Take particular care with anything that could identify or locate a child.
+- **Ask before recording others.** Get everyone’s permission before recording a private conversation, voice chat or tabletop session, and confirm they agree before posting it. Permission to play or record a game doesn’t cover other people’s conversations or private messages.
+- **Check the whole recording.** Before going live, silence notifications and hide private windows. Review screenshots, audio, video and bug reports for personal details. Crop, blur or mute them before sharing. If something slips through, remove the exposed material promptly and alert the affected person privately.
+- **Keep criticism focused on the work.** Don’t use these permissions to harass, threaten, impersonate, expose someone’s identity or direct abuse at anyone.
+
+These permissions apply only to material I can license. Third-party rights, separate licenses and legal exceptions are explained below.
 
 ## Inspiration and original work
 
@@ -18,7 +45,7 @@ For example, you can sell an original game about a knight who grows in faith thr
 These permissions are free, worldwide and nonexclusive. They apply only to material I have the right to license in Christian RPG Gamers projects that link to or include this policy.
 
 - **Play, use and learn.** Download, install, run and back up public releases for personal use. Study the code and experiment with changes privately. Share links to the official releases. No credit is needed for these activities.
-- **Record and earn.** With credit, publish and monetize your own gameplay videos, livestreams, reviews, tutorials and guides. You may include gameplay footage and screenshots in your coverage and thumbnails. Ads, subscriptions, sponsorships and viewer tips are welcome.
+- **Record and earn.** See [Record, stream and share](#record-stream-and-share) for monetization, credit and privacy terms.
 - **Make and share fan works.** With credit, create and share free, noncommercial unofficial fan art, fiction, comics and tabletop adventures featuring my characters and settings. A general tip jar is fine if the work is free to everyone and payment buys no access, early release or rewards.
 
 ## How to give credit

@@ -8,6 +8,8 @@ I’m Phil. I bring stories from my tabletop campaigns into games about faith, s
 
 **[Play all 10 browser games](https://christianrpggamers.github.io/arcade/)** · [Apps and tools](#tabletop-and-learning) · [Updates](#updates-only)
 
+> **[Record, stream and share](https://github.com/ChristianRPGGamers/ChristianRPGGamers/blob/main/COPYRIGHT.md#record-stream-and-share)** · You may record, stream, review and monetize your own coverage with credit to Phil of Christian RPG Gamers. Honest criticism is welcome. Please speak in good faith and protect everyone’s privacy, including your own.
+
 [![Absolution — The Weight of Sin](https://raw.githubusercontent.com/ChristianRPGGamers/absolution/dev11-beta/absolution.png)](https://christianrpggamers.github.io/absolution/)
 
 **[Play Absolution in your browser](https://christianrpggamers.github.io/absolution/)** · [Download Dev 11](https://github.com/ChristianRPGGamers/absolution/releases/latest/download/Absolution.html) · [Controls & screenshots](https://github.com/ChristianRPGGamers/absolution) · [Report a bug](https://github.com/ChristianRPGGamers/absolution/issues/new/choose)
